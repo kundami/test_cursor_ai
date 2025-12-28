@@ -1,0 +1,13 @@
+{
+  "version": "5",
+  "dialect": "pg",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1766718036191,
+      "tag": "0000_fantastic_madrox",
+      "breakpoints": true
+    }
+  ]
+}
